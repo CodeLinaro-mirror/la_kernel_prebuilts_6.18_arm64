@@ -43,6 +43,7 @@ usbserial.ko
 ftdi_sio.ko
 ptp.ko
 pwrseq-core.ko
+dwc_pcie_pmu.ko
 rust_binder.ko
 pps_core.ko
 hci_uart.ko
