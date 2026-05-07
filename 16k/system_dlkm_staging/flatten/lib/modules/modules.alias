@@ -62,6 +62,7 @@ alias usb:v2357p0602d*dc*dsc*dp*ic*isc*ip*in* r8152
 alias usb:v2001pB301d*dc*dsc*dp*ic*isc*ip*in* r8152
 alias usb:v413CpB097d*dc*dsc*dp*ic*isc*ip*in* r8152
 alias usb:v0B05p1976d*dc*dsc*dp*ic*isc*ip*in* r8152
+alias usb:v20F4pE02Bd*dc*dsc*dp*ic*isc*ip*in* r8152
 alias usb:v077Bp2226d*dc*dsc*dp*ic*isc*ip*in* asix
 alias usb:v0846p1040d*dc*dsc*dp*ic*isc*ip*in* asix
 alias usb:v2001p1A00d*dc*dsc*dp*ic*isc*ip*in* asix
@@ -310,6 +311,7 @@ alias usb:v1BC7p0021d*dc*dsc*dp*ic*isc*ip*in* cdc_acm
 alias usb:v1BC7p0023d*dc*dsc*dp*ic*isc*ip*in* cdc_acm
 alias usb:v27C6p5395d*dc*dsc*dp*ic*isc*ip*in* cdc_acm
 alias usb:v32A7p0000d*dc*dsc*dp*ic*isc*ip*in* cdc_acm
+alias usb:v1A86p55D3d*dc*dsc*dp*ic*isc*ip*in* cdc_acm
 alias usb:v*p*d*dc*dsc*dp*ic02isc02ip00in* cdc_acm
 alias usb:v*p*d*dc*dsc*dp*ic02isc02ip01in* cdc_acm
 alias usb:v*p*d*dc*dsc*dp*ic02isc02ip02in* cdc_acm
