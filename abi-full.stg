@@ -2534,6 +2534,11 @@ pointer_reference {
   pointee_type_id: 0x3100f3b8
 }
 pointer_reference {
+  id: 0x06d389a0
+  kind: POINTER
+  pointee_type_id: 0x310ec01d
+}
+pointer_reference {
   id: 0x06dcdc5a
   kind: POINTER
   pointee_type_id: 0x313397f7
@@ -364051,6 +364056,14 @@ enumeration {
       name: "QUERY_ATTR_IDN_WB_BUF_RESIZE_STATUS"
       value: 62
     }
+    enumerator {
+      name: "QUERY_ATTR_IDN_TX_EQ_GN_SETTINGS"
+      value: 71
+    }
+    enumerator {
+      name: "QUERY_ATTR_IDN_TX_EQ_GN_SETTINGS_EXT"
+      value: 72
+    }
   }
 }
 enumeration {
@@ -402683,6 +402696,14 @@ function {
   parameter_id: 0x18bd6530
 }
 function {
+  id: 0x37ade47b
+  return_type_id: 0x33756485
+  parameter_id: 0x1e85f467
+  parameter_id: 0x6720d32f
+  parameter_id: 0xf1a6dfed
+  parameter_id: 0x2fb2b385
+}
+function {
   id: 0x37d5564f
   return_type_id: 0x33756485
   parameter_id: 0x19e66c71
@@ -415695,6 +415716,13 @@ function {
   parameter_id: 0x0292b875
 }
 function {
+  id: 0x935ab420
+  return_type_id: 0x6720d32f
+  parameter_id: 0x3f37d9d5
+  parameter_id: 0x4585663f
+  parameter_id: 0x06d389a0
+}
+function {
   id: 0x935b00c2
   return_type_id: 0x6720d32f
   parameter_id: 0x3f37d9d5
@@ -421332,6 +421360,14 @@ function {
   parameter_id: 0xc9082b19
 }
 function {
+  id: 0x98c5c985
+  return_type_id: 0x6720d32f
+  parameter_id: 0x18bd6530
+  parameter_id: 0xd5df6730
+  parameter_id: 0xf435685e
+  parameter_id: 0x00c83ba6
+}
+function {
   id: 0x98c5cae2
   return_type_id: 0x6720d32f
   parameter_id: 0x17a37c1c
@@ -421554,6 +421590,13 @@ function {
   return_type_id: 0x6720d32f
   parameter_id: 0x165dc292
   parameter_id: 0x39947122
+}
+function {
+  id: 0x98f41aa6
+  return_type_id: 0x6720d32f
+  parameter_id: 0x18bd6530
+  parameter_id: 0xd5df6730
+  parameter_id: 0x33756485
 }
 function {
   id: 0x98fb76e9
@@ -423967,6 +424010,13 @@ function {
   parameter_id: 0x3e5d9ebb
 }
 function {
+  id: 0x9a9d2737
+  return_type_id: 0x6720d32f
+  parameter_id: 0x18bd6530
+  parameter_id: 0x4585663f
+  parameter_id: 0x92233392
+}
+function {
   id: 0x9aa0b156
   return_type_id: 0x6720d32f
   parameter_id: 0x18ea6ae3
@@ -424367,6 +424417,13 @@ function {
   parameter_id: 0x309e18ad
 }
 function {
+  id: 0x9acd4ef5
+  return_type_id: 0x6720d32f
+  parameter_id: 0x1d19a9d5
+  parameter_id: 0x0483e6f8
+  parameter_id: 0x6720d32f
+}
+function {
   id: 0x9ad0bd67
   return_type_id: 0x6720d32f
   parameter_id: 0x1b337410
@@ -424739,6 +424796,13 @@ function {
   parameter_id: 0x2ee22f06
 }
 function {
+  id: 0x9b10f674
+  return_type_id: 0x6720d32f
+  parameter_id: 0x18bd6530
+  parameter_id: 0x2e029f76
+  parameter_id: 0x1d19a9d5
+}
+function {
   id: 0x9b110126
   return_type_id: 0x6720d32f
   parameter_id: 0x18bd6530
@@ -424769,6 +424833,18 @@ function {
   parameter_id: 0x18bd6530
   parameter_id: 0x2e029f76
   parameter_id: 0x1d19a9d5
+  parameter_id: 0x6720d32f
+  parameter_id: 0x11cfee5a
+}
+function {
+  id: 0x9b118cc9
+  return_type_id: 0x6720d32f
+  parameter_id: 0x18bd6530
+  parameter_id: 0x2e18f543
+  parameter_id: 0x1a5ea01f
+  parameter_id: 0x33756485
+  parameter_id: 0x33756485
+  parameter_id: 0xf1a6dfed
   parameter_id: 0x6720d32f
   parameter_id: 0x11cfee5a
 }
@@ -425915,6 +425991,12 @@ function {
   return_type_id: 0x6720d32f
   parameter_id: 0x160238dd
   parameter_id: 0xd41e888f
+}
+function {
+  id: 0x9b5025e2
+  return_type_id: 0x6720d32f
+  parameter_id: 0x18bd6530
+  parameter_id: 0x3fe7e06b
 }
 function {
   id: 0x9b506e5c
@@ -449146,6 +449228,15 @@ elf_symbol {
   full_name: "__traceiter_android_rvh_update_load_avg_se"
 }
 elf_symbol {
+  id: 0x6fdb7fd2
+  name: "__traceiter_android_rvh_update_load_sum"
+  is_defined: true
+  symbol_type: FUNCTION
+  crc: 0x7ec1e1ef
+  type_id: 0x9be2da56
+  full_name: "__traceiter_android_rvh_update_load_sum"
+}
+elf_symbol {
   id: 0x16809a5a
   name: "__traceiter_android_rvh_update_misfit_status"
   is_defined: true
@@ -449848,6 +449939,24 @@ elf_symbol {
   full_name: "__traceiter_android_vh_cma_alloc_end"
 }
 elf_symbol {
+  id: 0xd61f4b99
+  name: "__traceiter_android_vh_cma_alloc_lat_end"
+  is_defined: true
+  symbol_type: FUNCTION
+  crc: 0x906d1a62
+  type_id: 0x98f41aa6
+  full_name: "__traceiter_android_vh_cma_alloc_lat_end"
+}
+elf_symbol {
+  id: 0x55cd1855
+  name: "__traceiter_android_vh_cma_alloc_lat_start"
+  is_defined: true
+  symbol_type: FUNCTION
+  crc: 0x6a58317c
+  type_id: 0x9b5025e2
+  full_name: "__traceiter_android_vh_cma_alloc_lat_start"
+}
+elf_symbol {
   id: 0x9cbc7813
   name: "__traceiter_android_vh_cma_alloc_retry"
   is_defined: true
@@ -450107,6 +450216,24 @@ elf_symbol {
   crc: 0xcdae24b4
   type_id: 0x9b6af5ed
   full_name: "__traceiter_android_vh_dma_heap_buffer_alloc_end"
+}
+elf_symbol {
+  id: 0xdd287008
+  name: "__traceiter_android_vh_dma_heap_buffer_alloc_lat_end"
+  is_defined: true
+  symbol_type: FUNCTION
+  crc: 0x3398120a
+  type_id: 0x98c5c985
+  full_name: "__traceiter_android_vh_dma_heap_buffer_alloc_lat_end"
+}
+elf_symbol {
+  id: 0x345346b5
+  name: "__traceiter_android_vh_dma_heap_buffer_alloc_lat_start"
+  is_defined: true
+  symbol_type: FUNCTION
+  crc: 0x6a58317c
+  type_id: 0x9b5025e2
+  full_name: "__traceiter_android_vh_dma_heap_buffer_alloc_lat_start"
 }
 elf_symbol {
   id: 0xbcd1a27c
@@ -451549,6 +451676,15 @@ elf_symbol {
   full_name: "__traceiter_android_vh_mm_customize_zone_pageset"
 }
 elf_symbol {
+  id: 0x67b594b4
+  name: "__traceiter_android_vh_mm_direct_reclaim_end"
+  is_defined: true
+  symbol_type: FUNCTION
+  crc: 0x49b4cb37
+  type_id: 0x9a9d2737
+  full_name: "__traceiter_android_vh_mm_direct_reclaim_end"
+}
+elf_symbol {
   id: 0x9f58159a
   name: "__traceiter_android_vh_mm_direct_reclaim_enter"
   is_defined: true
@@ -451565,6 +451701,15 @@ elf_symbol {
   crc: 0xc3231fcb
   type_id: 0x9b7ba7c5
   full_name: "__traceiter_android_vh_mm_direct_reclaim_exit"
+}
+elf_symbol {
+  id: 0x870be3b8
+  name: "__traceiter_android_vh_mm_direct_reclaim_start"
+  is_defined: true
+  symbol_type: FUNCTION
+  crc: 0x67fdab9a
+  type_id: 0x9b17d9b6
+  full_name: "__traceiter_android_vh_mm_direct_reclaim_start"
 }
 elf_symbol {
   id: 0xcaad5c9b
@@ -452863,6 +453008,15 @@ elf_symbol {
   full_name: "__traceiter_android_vh_shrink_node_memcgs"
 }
 elf_symbol {
+  id: 0x08ba7287
+  name: "__traceiter_android_vh_shrink_node_memcgs_bypass"
+  is_defined: true
+  symbol_type: FUNCTION
+  crc: 0x96b0dce1
+  type_id: 0x9b118cc9
+  full_name: "__traceiter_android_vh_shrink_node_memcgs_bypass"
+}
+elf_symbol {
   id: 0xdfd06b97
   name: "__traceiter_android_vh_shrink_slab_bypass"
   is_defined: true
@@ -453050,6 +453204,15 @@ elf_symbol {
   crc: 0xf2e4d2ab
   type_id: 0x9bb68fe1
   full_name: "__traceiter_android_vh_swapin_start"
+}
+elf_symbol {
+  id: 0x256f9a09
+  name: "__traceiter_android_vh_switching_to_scx"
+  is_defined: true
+  symbol_type: FUNCTION
+  crc: 0x6e8751c1
+  type_id: 0x9b10f674
+  full_name: "__traceiter_android_vh_switching_to_scx"
 }
 elf_symbol {
   id: 0x6786b230
@@ -456013,6 +456176,15 @@ elf_symbol {
   full_name: "__tracepoint_android_rvh_update_load_avg_se"
 }
 elf_symbol {
+  id: 0x51c819cc
+  name: "__tracepoint_android_rvh_update_load_sum"
+  is_defined: true
+  symbol_type: OBJECT
+  crc: 0x57962c48
+  type_id: 0x18ccbd2c
+  full_name: "__tracepoint_android_rvh_update_load_sum"
+}
+elf_symbol {
   id: 0x1362c5b0
   name: "__tracepoint_android_rvh_update_misfit_status"
   is_defined: true
@@ -456715,6 +456887,24 @@ elf_symbol {
   full_name: "__tracepoint_android_vh_cma_alloc_end"
 }
 elf_symbol {
+  id: 0xdbbfd393
+  name: "__tracepoint_android_vh_cma_alloc_lat_end"
+  is_defined: true
+  symbol_type: OBJECT
+  crc: 0x57962c48
+  type_id: 0x18ccbd2c
+  full_name: "__tracepoint_android_vh_cma_alloc_lat_end"
+}
+elf_symbol {
+  id: 0x1c09c9eb
+  name: "__tracepoint_android_vh_cma_alloc_lat_start"
+  is_defined: true
+  symbol_type: OBJECT
+  crc: 0x57962c48
+  type_id: 0x18ccbd2c
+  full_name: "__tracepoint_android_vh_cma_alloc_lat_start"
+}
+elf_symbol {
   id: 0xaf598d05
   name: "__tracepoint_android_vh_cma_alloc_retry"
   is_defined: true
@@ -456974,6 +457164,24 @@ elf_symbol {
   crc: 0x57962c48
   type_id: 0x18ccbd2c
   full_name: "__tracepoint_android_vh_dma_heap_buffer_alloc_end"
+}
+elf_symbol {
+  id: 0x30beda82
+  name: "__tracepoint_android_vh_dma_heap_buffer_alloc_lat_end"
+  is_defined: true
+  symbol_type: OBJECT
+  crc: 0x57962c48
+  type_id: 0x18ccbd2c
+  full_name: "__tracepoint_android_vh_dma_heap_buffer_alloc_lat_end"
+}
+elf_symbol {
+  id: 0x19f49f43
+  name: "__tracepoint_android_vh_dma_heap_buffer_alloc_lat_start"
+  is_defined: true
+  symbol_type: OBJECT
+  crc: 0x57962c48
+  type_id: 0x18ccbd2c
+  full_name: "__tracepoint_android_vh_dma_heap_buffer_alloc_lat_start"
 }
 elf_symbol {
   id: 0x9d32ef5e
@@ -458416,6 +458624,15 @@ elf_symbol {
   full_name: "__tracepoint_android_vh_mm_customize_zone_pageset"
 }
 elf_symbol {
+  id: 0xf4aa1b92
+  name: "__tracepoint_android_vh_mm_direct_reclaim_end"
+  is_defined: true
+  symbol_type: OBJECT
+  crc: 0x57962c48
+  type_id: 0x18ccbd2c
+  full_name: "__tracepoint_android_vh_mm_direct_reclaim_end"
+}
+elf_symbol {
   id: 0xd333a65c
   name: "__tracepoint_android_vh_mm_direct_reclaim_enter"
   is_defined: true
@@ -458432,6 +458649,15 @@ elf_symbol {
   crc: 0x57962c48
   type_id: 0x18ccbd2c
   full_name: "__tracepoint_android_vh_mm_direct_reclaim_exit"
+}
+elf_symbol {
+  id: 0xe95ea39a
+  name: "__tracepoint_android_vh_mm_direct_reclaim_start"
+  is_defined: true
+  symbol_type: OBJECT
+  crc: 0x57962c48
+  type_id: 0x18ccbd2c
+  full_name: "__tracepoint_android_vh_mm_direct_reclaim_start"
 }
 elf_symbol {
   id: 0x7eba0cb1
@@ -459739,6 +459965,15 @@ elf_symbol {
   full_name: "__tracepoint_android_vh_shrink_node_memcgs"
 }
 elf_symbol {
+  id: 0xec82f33d
+  name: "__tracepoint_android_vh_shrink_node_memcgs_bypass"
+  is_defined: true
+  symbol_type: OBJECT
+  crc: 0x57962c48
+  type_id: 0x18ccbd2c
+  full_name: "__tracepoint_android_vh_shrink_node_memcgs_bypass"
+}
+elf_symbol {
   id: 0x3e70324d
   name: "__tracepoint_android_vh_shrink_slab_bypass"
   is_defined: true
@@ -459926,6 +460161,15 @@ elf_symbol {
   crc: 0x57962c48
   type_id: 0x18ccbd2c
   full_name: "__tracepoint_android_vh_swapin_start"
+}
+elf_symbol {
+  id: 0x6d44d63b
+  name: "__tracepoint_android_vh_switching_to_scx"
+  is_defined: true
+  symbol_type: OBJECT
+  crc: 0x57962c48
+  type_id: 0x18ccbd2c
+  full_name: "__tracepoint_android_vh_switching_to_scx"
 }
 elf_symbol {
   id: 0x8be19b5e
@@ -474407,6 +474651,15 @@ elf_symbol {
   full_name: "dma_map_page_attrs"
 }
 elf_symbol {
+  id: 0x32cec943
+  name: "dma_map_phys"
+  is_defined: true
+  symbol_type: FUNCTION
+  crc: 0x7e9e2509
+  type_id: 0xbe42b117
+  full_name: "dma_map_phys"
+}
+elf_symbol {
   id: 0x18b0baef
   name: "dma_map_resource"
   is_defined: true
@@ -474675,6 +474928,15 @@ elf_symbol {
   crc: 0xbe443d9d
   type_id: 0x13b0e00f
   full_name: "dma_unmap_page_attrs"
+}
+elf_symbol {
+  id: 0xe8e05952
+  name: "dma_unmap_phys"
+  is_defined: true
+  symbol_type: FUNCTION
+  crc: 0xbe443d9d
+  type_id: 0x13b0e00f
+  full_name: "dma_unmap_phys"
 }
 elf_symbol {
   id: 0x0134874d
@@ -483015,6 +483277,15 @@ elf_symbol {
   crc: 0x019de15e
   type_id: 0x016a77c2
   full_name: "get_cached_msi_msg"
+}
+elf_symbol {
+  id: 0xef77a3de
+  name: "get_cmdline"
+  is_defined: true
+  symbol_type: FUNCTION
+  crc: 0xccf127ec
+  type_id: 0x9acd4ef5
+  full_name: "get_cmdline"
 }
 elf_symbol {
   id: 0xe8d92d04
@@ -500186,6 +500457,15 @@ elf_symbol {
   full_name: "percpu_up_write"
 }
 elf_symbol {
+  id: 0xd2981ed5
+  name: "perf_allow_kernel"
+  is_defined: true
+  symbol_type: FUNCTION
+  crc: 0x7851be11
+  type_id: 0x9d80e32f
+  full_name: "perf_allow_kernel"
+}
+elf_symbol {
   id: 0xf9e83d36
   name: "perf_aux_output_begin"
   is_defined: true
@@ -502038,6 +502318,15 @@ elf_symbol {
   crc: 0x44c2aa6c
   type_id: 0x935b00c2
   full_name: "platform_get_irq"
+}
+elf_symbol {
+  id: 0xa43f7f43
+  name: "platform_get_irq_affinity"
+  is_defined: true
+  symbol_type: FUNCTION
+  crc: 0x1b38a75d
+  type_id: 0x935ab420
+  full_name: "platform_get_irq_affinity"
 }
 elf_symbol {
   id: 0xaa322a74
@@ -516156,6 +516445,15 @@ elf_symbol {
   full_name: "try_to_free_mem_cgroup_pages"
 }
 elf_symbol {
+  id: 0xb95bc64f
+  name: "try_to_free_pages"
+  is_defined: true
+  symbol_type: FUNCTION
+  crc: 0x05f0d2a4
+  type_id: 0x37ade47b
+  full_name: "try_to_free_pages"
+}
+elf_symbol {
   id: 0xe54aec5b
   name: "try_wait_for_completion"
   is_defined: true
@@ -527180,6 +527478,7 @@ interface {
   symbol_id: 0xa1fc4e45
   symbol_id: 0xea6ec56d
   symbol_id: 0x42b8fcc6
+  symbol_id: 0x6fdb7fd2
   symbol_id: 0x16809a5a
   symbol_id: 0x47fa897e
   symbol_id: 0x71c5eeb6
@@ -527258,6 +527557,8 @@ interface {
   symbol_id: 0xc308efa9
   symbol_id: 0x672f593f
   symbol_id: 0xe0295cb9
+  symbol_id: 0xd61f4b99
+  symbol_id: 0x55cd1855
   symbol_id: 0x9cbc7813
   symbol_id: 0x943ca30b
   symbol_id: 0x98a764e2
@@ -527287,6 +527588,8 @@ interface {
   symbol_id: 0x5db6a094
   symbol_id: 0x6664371a
   symbol_id: 0x94b48bb0
+  symbol_id: 0xdd287008
+  symbol_id: 0x345346b5
   symbol_id: 0xbcd1a27c
   symbol_id: 0x5e9ed424
   symbol_id: 0xb7d9e03a
@@ -527447,8 +527750,10 @@ interface {
   symbol_id: 0xcbb71c7c
   symbol_id: 0x2be8352c
   symbol_id: 0xa792d107
+  symbol_id: 0x67b594b4
   symbol_id: 0x9f58159a
   symbol_id: 0x29c67d40
+  symbol_id: 0x870be3b8
   symbol_id: 0xcaad5c9b
   symbol_id: 0x3fe16974
   symbol_id: 0x7f7c30a9
@@ -527593,6 +527898,7 @@ interface {
   symbol_id: 0x1e6acbc8
   symbol_id: 0x6f5e0f48
   symbol_id: 0x709279fd
+  symbol_id: 0x08ba7287
   symbol_id: 0xdfd06b97
   symbol_id: 0xefb84d10
   symbol_id: 0x69c3749b
@@ -527614,6 +527920,7 @@ interface {
   symbol_id: 0x51c4ce10
   symbol_id: 0xe15c6398
   symbol_id: 0xeb557125
+  symbol_id: 0x256f9a09
   symbol_id: 0x6786b230
   symbol_id: 0xf5d1380a
   symbol_id: 0x6dae8aa1
@@ -527943,6 +528250,7 @@ interface {
   symbol_id: 0x23231c63
   symbol_id: 0x1dace1db
   symbol_id: 0x8ca0ae74
+  symbol_id: 0x51c819cc
   symbol_id: 0x1362c5b0
   symbol_id: 0x6c04db48
   symbol_id: 0x0852bdac
@@ -528021,6 +528329,8 @@ interface {
   symbol_id: 0x36fc8313
   symbol_id: 0xfbbf2da1
   symbol_id: 0x74d9da97
+  symbol_id: 0xdbbfd393
+  symbol_id: 0x1c09c9eb
   symbol_id: 0xaf598d05
   symbol_id: 0xb122c55d
   symbol_id: 0xfaa47418
@@ -528050,6 +528360,8 @@ interface {
   symbol_id: 0x694ad7a6
   symbol_id: 0x7bbd7744
   symbol_id: 0x30442e2e
+  symbol_id: 0x30beda82
+  symbol_id: 0x19f49f43
   symbol_id: 0x9d32ef5e
   symbol_id: 0x325e746a
   symbol_id: 0x066e59a8
@@ -528210,8 +528522,10 @@ interface {
   symbol_id: 0x329b593e
   symbol_id: 0x4c4316c6
   symbol_id: 0xc25513c9
+  symbol_id: 0xf4aa1b92
   symbol_id: 0xd333a65c
   symbol_id: 0xddcff44a
+  symbol_id: 0xe95ea39a
   symbol_id: 0x7eba0cb1
   symbol_id: 0x533ca98e
   symbol_id: 0x046ed8db
@@ -528357,6 +528671,7 @@ interface {
   symbol_id: 0x8a3d0382
   symbol_id: 0x1f2d6f1e
   symbol_id: 0x87db1583
+  symbol_id: 0xec82f33d
   symbol_id: 0x3e70324d
   symbol_id: 0x29cbdcb2
   symbol_id: 0xc8a7ac69
@@ -528378,6 +528693,7 @@ interface {
   symbol_id: 0x9bdbd8da
   symbol_id: 0xaf5a6a16
   symbol_id: 0x6a8c0907
+  symbol_id: 0x6d44d63b
   symbol_id: 0x8be19b5e
   symbol_id: 0xcf9b99d4
   symbol_id: 0xf9259183
@@ -529982,6 +530298,7 @@ interface {
   symbol_id: 0x94a241ab
   symbol_id: 0xfa93d27a
   symbol_id: 0x6accd8d9
+  symbol_id: 0x32cec943
   symbol_id: 0x18b0baef
   symbol_id: 0x13f645c1
   symbol_id: 0xb989e3a2
@@ -530012,6 +530329,7 @@ interface {
   symbol_id: 0x7995e8e7
   symbol_id: 0x63bf1796
   symbol_id: 0x45690ea2
+  symbol_id: 0xe8e05952
   symbol_id: 0x0134874d
   symbol_id: 0xe5a171eb
   symbol_id: 0xc4a6e691
@@ -530937,6 +531255,7 @@ interface {
   symbol_id: 0x78414415
   symbol_id: 0x993f37c8
   symbol_id: 0x10f04788
+  symbol_id: 0xef77a3de
   symbol_id: 0xe8d92d04
   symbol_id: 0xafbdd1c4
   symbol_id: 0x0431ade4
@@ -532841,6 +533160,7 @@ interface {
   symbol_id: 0x22f7748e
   symbol_id: 0x12951e5c
   symbol_id: 0xe4bc7703
+  symbol_id: 0xd2981ed5
   symbol_id: 0xf9e83d36
   symbol_id: 0x80bebca0
   symbol_id: 0xe207c73b
@@ -533047,6 +533367,7 @@ interface {
   symbol_id: 0x2c91b5be
   symbol_id: 0xf8b12136
   symbol_id: 0xb11c92aa
+  symbol_id: 0xa43f7f43
   symbol_id: 0xaa322a74
   symbol_id: 0x0d9f5d07
   symbol_id: 0x864eb34f
@@ -534615,6 +534936,7 @@ interface {
   symbol_id: 0x875f9af7
   symbol_id: 0x3d986fb5
   symbol_id: 0x8814f5b8
+  symbol_id: 0xb95bc64f
   symbol_id: 0xe54aec5b
   symbol_id: 0xce4acc7b
   symbol_id: 0xe244df50

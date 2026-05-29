@@ -14323,6 +14323,7 @@
   __traceiter_android_vh_sched_setaffinity_early
   __traceiter_android_vh_scx_enabled
   __traceiter_android_vh_scx_enq_to_priq
+  __traceiter_android_vh_switching_to_scx
   __traceiter_android_vh_scx_exit_on_abnormal
   __traceiter_android_vh_scx_fix_prev_slice
   __traceiter_android_vh_scx_ops_consider_migration
@@ -14427,6 +14428,7 @@
   __tracepoint_android_vh_sched_setaffinity_early
   __tracepoint_android_vh_scx_enabled
   __tracepoint_android_vh_scx_enq_to_priq
+  __tracepoint_android_vh_switching_to_scx
   __tracepoint_android_vh_scx_exit_on_abnormal
   __tracepoint_android_vh_scx_fix_prev_slice
   __tracepoint_android_vh_scx_ops_consider_migration
@@ -14513,6 +14515,7 @@
   __traceiter_android_vh_mglru_should_abort_scan_ex
   __traceiter_android_vh_alloc_pages_entry
   __traceiter_android_vh_filemap_get_folio
+  __traceiter_android_vh_shrink_node_memcgs_bypass
   __tracepoint_android_vh_lru_gen_add_folio_skip
   __tracepoint_android_vh_lru_gen_del_folio_skip
   __tracepoint_android_vh_evict_folios_bypass
@@ -14524,6 +14527,7 @@
   __tracepoint_android_vh_mglru_should_abort_scan_ex
   __tracepoint_android_vh_alloc_pages_entry
   __tracepoint_android_vh_filemap_get_folio
+  __tracepoint_android_vh_shrink_node_memcgs_bypass
   timer_init_key
   alloc_workqueue_noprof
   alloc_workqueue_attrs_noprof
@@ -15428,6 +15432,7 @@
   gen_pool_has_addr
   gen_pool_set_algo
   gen_pool_size
+  get_cmdline
   get_cpu_device
   get_cpu_idle_time
   get_cpu_idle_time_us
@@ -16652,6 +16657,7 @@
   __traceiter_android_rvh_hw_protection_shutdown
   __traceiter_android_rvh_task_fits_cpu
   __traceiter_android_rvh_ufs_reprogram_all_keys
+  __traceiter_android_rvh_update_load_sum
   __traceiter_android_vh_alter_futex_plist_add
   __traceiter_android_vh_cpu_idle_enter
   __traceiter_android_vh_cpu_idle_exit
@@ -16689,6 +16695,7 @@
   __tracepoint_android_rvh_hw_protection_shutdown
   __tracepoint_android_rvh_task_fits_cpu
   __tracepoint_android_rvh_ufs_reprogram_all_keys
+  __tracepoint_android_rvh_update_load_sum
   __tracepoint_android_vh_alter_futex_plist_add
   __tracepoint_android_vh_cpu_idle_enter
   __tracepoint_android_vh_cpu_idle_exit
@@ -17759,6 +17766,7 @@
   dma_iova_unlink
   dmam_alloc_attrs
   dma_map_page_attrs
+  dma_map_phys
   dma_map_resource
   dma_map_sg_attrs
   dma_map_sgtable
@@ -17777,6 +17785,7 @@
   __dma_sync_single_for_cpu
   __dma_sync_single_for_device
   dma_unmap_page_attrs
+  dma_unmap_phys
   dma_unmap_resource
   dma_unmap_sg_attrs
   dma_vmap_noncontiguous
@@ -18533,6 +18542,7 @@
   ipv6_skip_exthdr
   ipv6_stub
   __irq_apply_affinity_hint
+  irq_work_run
   irq_check_status_bit
   irq_chip_ack_parent
   irq_chip_disable_parent
@@ -19241,6 +19251,7 @@
   __per_cpu_offset
   per_cpu_ptr_to_phys
   percpu_up_write
+  perf_allow_kernel
   perf_aux_output_begin
   perf_aux_output_end
   perf_aux_output_flag
@@ -19347,6 +19358,7 @@
   __platform_driver_register
   platform_driver_unregister
   platform_get_irq
+  platform_get_irq_affinity
   platform_get_irq_byname
   platform_get_irq_byname_optional
   platform_get_irq_optional
@@ -26894,6 +26906,19 @@
  __traceiter_android_vh_cma_alloc_end
  __tracepoint_android_vh_cma_alloc_bypass
  __traceiter_android_vh_cma_alloc_bypass
+ __traceiter_android_vh_cma_alloc_lat_start
+ __tracepoint_android_vh_cma_alloc_lat_start
+ __traceiter_android_vh_cma_alloc_lat_end
+ __tracepoint_android_vh_cma_alloc_lat_end
+ __traceiter_android_vh_dma_heap_buffer_alloc_lat_start
+ __tracepoint_android_vh_dma_heap_buffer_alloc_lat_start
+ __traceiter_android_vh_dma_heap_buffer_alloc_lat_end
+ __tracepoint_android_vh_dma_heap_buffer_alloc_lat_end
+ __tracepoint_android_vh_mm_direct_reclaim_start
+ __traceiter_android_vh_mm_direct_reclaim_start
+ __tracepoint_android_vh_mm_direct_reclaim_end
+ __traceiter_android_vh_mm_direct_reclaim_end
+ try_to_free_pages
 
 # required by mi clean page
  __traceiter_android_vh_folio_end_writeback
@@ -26986,6 +27011,8 @@
  dev_pm_opp_find_freq_ceil_indexed
  __tracepoint_android_rvh_ufs_complete_init
  __traceiter_android_rvh_ufs_complete_init
+ blk_mq_freeze_queue_nomemsave
+ blk_mq_unfreeze_queue_nomemrestore
 
 # required by pte preread
  __traceiter_android_vh_mmput
