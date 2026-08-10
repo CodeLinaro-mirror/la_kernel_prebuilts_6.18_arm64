@@ -135,6 +135,68 @@
   typec_unregister_plug
 
 [abi_symbol_list]
+  sdhci_enable_sdio_irq
+  uart_get_divisor
+  uart_handle_cts_change
+  uart_handle_dcd_change
+  uart_insert_char
+  ehci_init_driver
+  ehci_setup
+  usb_add_phy_dev
+  usb_remove_phy
+  call_rcu
+  devm_devfreq_remove_device
+  dev_pm_opp_remove
+  dma_fence_array_ops
+  dma_fence_enable_sw_signaling
+  idr_replace
+  kthread_freezable_should_stop
+  rcu_barrier
+  sdhci_resume_host
+  sdhci_send_tuning
+  sdhci_set_clock
+  sdhci_set_uhs_signaling
+  sdhci_suspend_host
+  sdhci_reset_tuning
+  __traceiter_android_vh_map_util_freq
+  __traceiter_android_rvh_set_task_comm
+  __tracepoint_android_rvh_set_task_comm
+  __tracepoint_android_vh_map_util_freq
+  clk_set_rate_exclusive
+  clk_rate_exclusive_put
+  media_device_register_entity
+  media_device_unregister_entity
+  v4l2_ctrl_get_menu
+  v4l2_ctrl_type_op_equal
+  v4l2_ctrl_type_op_init
+  v4l2_ctrl_type_op_log
+  v4l2_m2m_buf_done_and_job_finish
+  v4l2_m2m_last_buf
+  v4l2_type_names
+  devm_devfreq_register_opp_notifier
+  kmem_cache_size
+  memset16
+  extcon_find_edev_by_node
+  phy_pm_runtime_put_sync
+  usb_get_maximum_ssp_rate
+  clk_register_mux_table
+  input_device_enabled
+  fwnode_create_software_node
+  devm_of_find_backlight
+  drm_of_component_probe
+  mipi_dsi_set_maximum_return_packet_size
+  usb_set_interface
+  usb_control_msg
+  snd_usb_find_format
+  cpufreq_update_policy
+  dev_nit_active_rcu
+  drm_atomic_helper_async_commit
+  drm_self_refresh_helper_update_avg_times
+  snd_usb_find_suppported_substream
+  snd_usb_rediscover_devices
+
+
+[abi_symbol_list]
 # commonly used symbols
   add_uevent_var
   alloc_io_pgtable_ops
@@ -3671,7 +3733,6 @@
   blocking_notifier_chain_unregister
   bpf_trace_run1
   bpf_trace_run10
-  bpf_trace_run11
   bpf_trace_run2
   bpf_trace_run3
   bpf_trace_run4
@@ -4374,6 +4435,7 @@
   __register_chrdev
   register_chrdev_region
   register_die_notifier
+  register_kprobe
   register_netdev
   register_netdevice
   register_pm_notifier
@@ -4521,6 +4583,7 @@
   synchronize_rcu
   syscon_regmap_lookup_by_phandle
   sysfs_add_file_to_group
+  sysfs_add_link_to_group
   sysfs_create_bin_file
   sysfs_create_file_ns
   sysfs_create_files
@@ -4606,6 +4669,7 @@
   unpin_user_page
   __unregister_chrdev
   unregister_chrdev_region
+  unregister_kprobe
   unregister_netdev
   unregister_netdevice_queue
   unregister_pm_notifier
@@ -4707,7 +4771,12 @@
   __xa_insert
   xa_load
 
+# required by akkstub.ko
+  caches_clean_inval_pou
+  kick_all_cpus_sync
+
 # required by cfg80211.ko
+  bpf_trace_run11
   debugfs_change_name
   dev_change_net_namespace
   dev_close
@@ -4827,7 +4896,6 @@
   perf_pmu_unregister
   perf_report_aux_output_id
   platform_bus_type
-  sysfs_add_link_to_group
   sysfs_remove_file_from_group
   sysfs_remove_link_from_group
 
@@ -5160,9 +5228,6 @@
   __traceiter_error_report_end
   __tracepoint_error_report_end
 
-# required by exynos-mifgov.ko
-  __trace_puts
-
 # required by exynos-mpam.ko
   kobject_move
 
@@ -5191,8 +5256,6 @@
 
 # required by exynos-pm.ko
   pm_get_active_wakeup_sources
-  register_kprobe
-  unregister_kprobe
 
 # required by exynos-usb-audio-offloading.ko
   snd_ctl_add
@@ -5201,6 +5264,8 @@
   usb_altnum_to_altsetting
   usb_choose_configuration
   usb_ifnum_to_if
+  usb_offload_get
+  usb_offload_put
   xhci_get_endpoint_index
   xhci_get_ep_ctx
   xhci_sideband_add_endpoint
@@ -5240,6 +5305,8 @@
   console_trylock
   debugfs_create_u64
   devm_drm_panel_bridge_add_typed
+  dma_fence_chain_ops
+  dma_fence_chain_walk
   __do_once_done
   __do_once_start
   drm_add_edid_modes
@@ -8231,6 +8298,7 @@
   crypto_alloc_acomp
   device_match_name
   __devm_alloc_percpu
+  dummy_irq_chip
   file_bdev
   filemap_fdatawrite_range_kick
   file_ra_state_init
@@ -8246,6 +8314,8 @@
   gpiod_cansleep
   gpio_device_find
   gpio_device_get_chip
+  __irq_domain_alloc_fwnode
+  irq_domain_free_fwnode
   I_BDEV
   kmsg_dump_get_line
   kmsg_dump_rewind
@@ -8255,6 +8325,13 @@
   mas_next
   mm_access
   panic_in_progress
+  phy_connect_direct
+  phy_find_first
+  phy_get_pause
+  phy_mii_ioctl
+  phy_set_asym_pause
+  phy_support_asym_pause
+  platform_get_ethdev_address
   prep_compound_page
   prep_new_hpage
   proc_set_size
@@ -8429,6 +8506,21 @@
   unregister_console
   unregister_die_notifier
   unregister_restart_handler
+  usbnet_change_mtu
+  usbnet_defer_kevent
+  usbnet_get_drvinfo
+  usbnet_get_endpoints
+  usbnet_get_link
+  usbnet_get_link_ksettings_mii
+  usbnet_get_msglevel
+  usbnet_nway_reset
+  usbnet_read_cmd
+  usbnet_read_cmd_nopm
+  usbnet_set_link_ksettings_mii
+  usbnet_set_msglevel
+  usbnet_write_cmd
+  usbnet_write_cmd_async
+  usbnet_write_cmd_nopm
   vfs_fsync_range
   yield
   start_creating_path
@@ -8462,6 +8554,9 @@
   locks_init_lock
   vfs_lock_file
   locks_alloc_lock
+  sha256
+  vfs_iter_read
+  vfs_iter_write
 
 [abi_symbol_list]
   netdev_get_name
@@ -9050,6 +9145,7 @@
   __bitmap_replace
   __bitmap_set
   __bitmap_subset
+  bitmap_to_arr32
   __bitmap_weight
   __bitmap_xor
   bitmap_zalloc
@@ -9694,6 +9790,7 @@
   drm_atomic_helper_commit_modeset_disables
   drm_atomic_helper_commit_modeset_enables
   drm_atomic_helper_commit_planes
+  drm_atomic_helper_commit_tail
   drm_atomic_helper_commit_tail_rpm
   drm_atomic_helper_connector_destroy_state
   drm_atomic_helper_connector_duplicate_state
@@ -9751,6 +9848,7 @@
   drm_client_register
   drm_client_release
   drm_client_rotation
+  drm_color_ctm_s31_32_to_qm_n
   drm_compat_ioctl
   drm_connector_atomic_hdr_metadata_equal
   drm_connector_attach_colorspace_property
@@ -9776,6 +9874,7 @@
   drm_crtc_cleanup
   __drm_crtc_commit_free
   drm_crtc_commit_wait
+  drm_crtc_enable_color_mgmt
   drm_crtc_handle_vblank
   drm_crtc_init_with_planes
   drm_crtc_send_vblank_event
@@ -9915,6 +10014,7 @@
   drm_modeset_acquire_init
   drm_modeset_backoff
   drm_mode_set_config_internal
+  drm_mode_set_crtcinfo
   drm_modeset_drop_locks
   drm_modeset_lock
   drm_modeset_lock_all
@@ -10098,6 +10198,7 @@
   fwnode_graph_get_endpoint_by_id
   fwnode_graph_get_next_endpoint
   fwnode_graph_get_remote_endpoint
+  fwnode_graph_parse_endpoint
   fwnode_handle_get
   fwnode_irq_get_byname
   fwnode_mdio_find_device
@@ -10161,6 +10262,7 @@
   get_cpu_device
   get_device
   get_device_system_crosststamp
+  get_file_active
   get_file_rcu
   get_net_ns_by_fd
   get_net_ns_by_pid
@@ -10199,6 +10301,7 @@
   gpiod_get_value
   gpiod_get_value_cansleep
   gpiod_is_active_low
+  gpiod_put
   gpiod_set_array_value_cansleep
   gpiod_set_consumer_name
   gpiod_set_raw_value
@@ -10991,6 +11094,7 @@
   phy_init_hw
   phylink_connect_phy
   phylink_create
+  phylink_decode_usxgmii_word
   phylink_destroy
   phylink_disconnect_phy
   phylink_ethtool_get_eee
@@ -11444,6 +11548,8 @@
   sdio_f0_readb
   sdio_f0_writeb
   sdio_get_host_pm_caps
+  sdio_memcpy_fromio
+  sdio_memcpy_toio
   sdio_readb
   sdio_readsb
   __sdio_register_driver
@@ -28984,6 +29090,11 @@
   vlan_vids_add_by_dev
   vlan_vids_del_by_dev
 
+# required by pkvm_iommu_temp.ko
+  kvm_iommu_register_driver
+  kvm_iommu_register_hyp_ops
+  __pkvm_load_el2_module
+
 # required by pl111_drm.ko
   __clk_get_name
   clk_hw_get_parent
@@ -29074,6 +29185,7 @@
 
 # required by snd-aloop.ko
   devm_kstrdup
+  hrtimer_try_to_cancel
   snd_card_ref
   snd_card_rw_proc_new
   snd_ctl_boolean_mono_info
@@ -29543,12 +29655,6 @@
   __drm_debug_trace
   __drm_printfn_trace
 
-# required by pkvm_iommu_temp.ko
-  __pkvm_load_el2_module
-  kvm_iommu_register_driver
-  kvm_iommu_register_hyp_ops
-
-
 [abi_symbol_list]
   apply_workqueue_attrs
   bdev_file_open_by_dev
@@ -29675,6 +29781,8 @@
   __traceiter_android_rvh_udpv6_recvmsg
   __traceiter_android_rvh_udpv6_sendmsg
   __traceiter_android_rvh_percpu_rwsem_wait_complete
+  __traceiter_android_rvh_vmscan_kswapd_done
+  __traceiter_android_rvh_vmscan_kswapd_wake
   __traceiter_android_vh_alter_mutex_list_add
   __traceiter_android_vh_alter_rwsem_list_add
   __traceiter_android_vh_bd_link_disk_holder
@@ -29742,6 +29850,7 @@
   __traceiter_android_vh_oom_swapmem_gather_finish
   __traceiter_android_vh_oom_swapmem_gather_init
   __traceiter_android_vh_page_cache_ra_mark
+  __traceiter_android_vh_page_referenced_check_bypass
   __traceiter_android_vh_pick_swap_device_bypass
   __traceiter_android_vh_ra_alloc_retry
   __traceiter_android_vh_record_rwsem_reader_owned
@@ -29784,6 +29893,7 @@
   __traceiter_tcp_retransmit_skb
   __traceiter_workqueue_execute_end
   __traceiter_workqueue_execute_start
+  __traceiter_signal_generate
   __traceiter_sys_exit
   __tracepoint_android_rvh_alloc_and_link_pwqs
   __traceiter_task_newtask
@@ -29827,6 +29937,8 @@
   __tracepoint_android_rvh_udpv6_recvmsg
   __tracepoint_android_rvh_udpv6_sendmsg
   __tracepoint_android_rvh_percpu_rwsem_wait_complete
+  __tracepoint_android_rvh_vmscan_kswapd_done
+  __tracepoint_android_rvh_vmscan_kswapd_wake
   __tracepoint_android_vh_alter_mutex_list_add
   __tracepoint_android_vh_alter_rwsem_list_add
   __tracepoint_android_vh_bd_link_disk_holder
@@ -29894,6 +30006,7 @@
   __tracepoint_android_vh_oom_swapmem_gather_finish
   __tracepoint_android_vh_oom_swapmem_gather_init
   __tracepoint_android_vh_page_cache_ra_mark
+  __tracepoint_android_vh_page_referenced_check_bypass
   __tracepoint_android_vh_pick_swap_device_bypass
   __tracepoint_android_vh_ra_alloc_retry
   __tracepoint_android_vh_record_rwsem_reader_owned
@@ -29936,6 +30049,7 @@
   __tracepoint_tcp_retransmit_skb
   __tracepoint_workqueue_execute_end
   __tracepoint_workqueue_execute_start
+  __tracepoint_signal_generate
   __tracepoint_sys_exit
   __tracepoint_task_newtask
   ucsi_send_command
